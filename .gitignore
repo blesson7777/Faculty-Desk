@@ -1,0 +1,39 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.bak
+*.old
+
+# Logs
+*.log
+
+# Local environment and machine-specific config
+.env
+.env.*
+!.env.example
+config.local.php
+connection.local.php
+
+# Dependency directories (if introduced later)
+vendor/
+node_modules/
+
+# Common runtime/generated folders
+cache/
+tmp/
+sessions/
+uploads/
+storage/
+
+# Local database backups/dumps
+db/*.local.sql
+db/*backup*.sql
+
